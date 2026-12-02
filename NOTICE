@@ -1,0 +1,10 @@
+This release contains code adapted from LLaVA (Copyright 2023 Haotian Liu),
+distributed under the Apache License, Version 2.0. See LICENSE.
+
+The SHIELD-specific modules are extracted and adapted from this repository's
+LLaVA implementation of "Unpacking Hateful Memes: Presupposed Context and False
+Claims" (arXiv:2510.09935).
+
+Datasets, cached features, and pretrained model weights are not included in the
+Git repository and retain their original terms. Llama 2 weights are governed
+by the Meta Llama 2 license, not this source-code license.

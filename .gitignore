@@ -1,0 +1,13 @@
+/assets/
+/outputs/
+/reports/
+/.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+.env
+.env.*
+*.tar
+*.tar.gz
+*.zip

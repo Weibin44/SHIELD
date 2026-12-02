@@ -1,0 +1,21 @@
+{
+  "k": 8,
+  "drop1": 0.3,
+  "drop2": 0.3,
+  "lora_alpha": 256,
+  "eval_batch_size": 5,
+  "train_batch_size": 5,
+  "epochs": 5.0,
+  "gradient_accumulation_steps": 3,
+  "eval_steps": 10,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0,
+  "warmup_ratio": 0.05,
+  "architecture": {
+    "dim": 1024,
+    "false_dim_override": 64,
+    "g_dim_override": 256,
+    "g_out_override": 256,
+    "myfc1_in_override": 1408
+  }
+}
